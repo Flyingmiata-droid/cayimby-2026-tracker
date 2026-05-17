@@ -36,7 +36,7 @@ Or via the GitHub website:
 1. Verify the URL renders correctly (mobile + desktop).
 2. Spot-check 2-3 bill numbers and statuses against [leginfo.legislature.ca.gov](https://leginfo.legislature.ca.gov) — the data was pulled live 2026-05-12 and should still be current within a few days.
 3. Update the placeholder `pilot-offer` link inside `index.html` to point to wherever the pilot offer page ends up hosted (or remove the link if you're keeping the offer in the email body only).
-4. Update `Nicksresume@protonmail.com` if you want a different contact route surfaced.
+4. Update `nick@rigbrain.io` if you want a different contact route surfaced.
 5. Once live, add the URL to `../docs/outreach/cold-emails-yimby-top5.md` so every cold email links to it.
 
 ## Refresh policy
